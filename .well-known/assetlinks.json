@@ -1,0 +1,26 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.bandeirantes.rtm.desenvolvedor",
+      "sha256_cert_fingerprints": ["27:4F:42:CC:55:3E:68:EC:93:FE:E5:0E:D1:5F:B8:97:8D:B0:79:39:A5:D0:1F:36:F5:FB:01:D2:5A:0D:2A:32"]
+    }
+  },
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.bandeirantes.merch.repositor",
+      "sha256_cert_fingerprints": ["E8:25:F3:7A:14:42:52:A3:3C:28:8F:70:6E:BB:9E:6C:01:FA:D7:65:9F:19:D9:13:65:CE:B1:F4:40:BB:FB:44"]
+    }
+  },
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.bandeirantes.merch.lider",
+      "sha256_cert_fingerprints": ["45:00:AB:A7:3E:66:D5:88:5E:EC:91:C6:42:E1:CF:6F:31:35:E3:5C:D3:B5:D4:A1:AF:B5:F9:CD:45:8E:AB:D9"]
+    }
+  }
+]
